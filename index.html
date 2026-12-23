@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#21130d">
+  <meta name="description" content="A candlelit balcony in Barcelona. Six letters from my future self and the first steps toward 2027.">
+  <title>Postcards from 2027</title>
+  <link rel="preload" as="image" href="balcony.jpg">
+  <link rel="preload" as="image" href="desk.jpg">
+  <link rel="preload" as="image" href="envelope.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="board.js"></script>
+</head>
+<body>
+  <main class="scene">
+    <section class="balcony" aria-labelledby="greeting">
+      <div class="view" aria-hidden="true"></div>
+      <div class="welcome">
+        <h1 id="greeting">Postcards from <span>2027</span></h1>
+        <p>Six letters from my future self</p>
+      </div>
+      <button class="enter" type="button" aria-label="View the letters on the table"></button>
+    </section>
+
+    <section class="desk" aria-labelledby="title" inert>
+      <div class="wood" aria-hidden="true"></div>
+      <header>
+        <h2 id="title">Postcards <i>from</i> 2027</h2>
+        <p class="count" aria-live="polite"></p>
+      </header>
+      <div class="letters" role="group" aria-label="Open a letter"></div>
+      <button class="navigate up" type="button"><span aria-hidden="true">↑</span> Back to the balcony</button>
+    </section>
+  </main>
+  <template id="envelope">
+    <button class="letter" type="button" aria-haspopup="dialog">
+      <span class="paper" aria-hidden="true">
+        <span class="pocket"></span>
+        <span class="flap"></span>
+        <span class="label"></span>
+        <span class="seal"></span>
+      </span>
+    </button>
+  </template>
+
+  <dialog aria-labelledby="letter-title">
+    <article class="message">
+      <button class="close" aria-label="Close letter" type="button">×</button>
+      <div class="stamp"><img alt=""></div>
+      <div class="dateline"></div>
+      <h2 id="letter-title"></h2>
+      <blockquote></blockquote>
+      <div class="step">
+        <h3>First step</h3>
+        <p></p>
+      </div>
+      <button class="return" type="button" autofocus>Return to the table <span aria-hidden="true">↓</span></button>
+    </article>
+  </dialog>
+</body>
+</html>
